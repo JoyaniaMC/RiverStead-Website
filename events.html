@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Riverstead - Events</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta property="og:title" content="events">
+    <meta property="og:description" content="This is Riverstead's Website where every project is hosted.">
+    <meta property="og:url" content="https://joyedlion.github.io/Riverstead">
+    <meta property="og:image" content="https://joyedlion.github.io/Riverstead/images/logo.png">
+    <meta property="og:site_name" content="Riverstead">
+    <meta name="theme-color" content="#7fcdff">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/x-icon" href="./images/favicon.ico">
+    <link rel="stylesheet" href="./style.css">
+    <script src="https://cdn.jsdelivr.net/gh/leonardosnt/mc-player-counter/dist/mc-player-counter.min.js"></script>
+</head>
+<body class="main">
+    <div class="header">
+        <img src="./images/banner.png" class="banner" alt="Riverstead Banner">
+        <div class="nav">
+            <a href="index.html" class="rivertext">RIVERSTEAD</a>
+            <a href="staff.html" class="nav1">Staff</a>
+            <a href="events.html" class="nav2">Events</a>
+            <a href="https://dsc.gg/riverstead" class="nav3">Discord</a>
+        </div>
+        <div>
+            <div>
+                <p class="server"><button onclick="navigator.clipboard.writeText('play.riverstead.xyz')" class="server" title="Copy Server IP">RIVERSTEAD</button></p>
+                <div>
+                    <p class="server2"><span data-playercounter-ip="play.joyania.xyz">0</span> online</p>
+                </div>
+            </div>
+            <div>
+                <a href="index.html"><img src="./images/logo.png" class="logo" alt="Riverstead Logo"></a>
+            </div>
+            <div>
+                <a href="https://dsc.gg/riverstead" target="_blank" class="dcserver" title="Join our Discord Server">DISCORD</a>
+            </div>
+            <div>
+                <span class="dcserver2">0</span><p class="dcserver3"> online</p>
+                <script>
+                    fetch("https://discord.com/api/guilds/1551009252909383772/widget.json")
+                        .then(r => r.json())
+                        .then(d => {
+                            document.querySelector('.dcserver2').textContent = d.presence_count;
+                        });
+                </script>
+            </div>
+        </div>
+    </div>
+ 
+    <div>
+        <br>
+        <br>
+        <br>
+        <p style="font-family: MC; text-align: center; font-size: 2rem; text-shadow: 3px 1px 2px #000;">Frosted Flake Event</p>
+        <p style="font-family: MC; text-align: center; font-size: 2rem; text-shadow: 3px 1px 2px #000;">ACTIVE NOW</p>
+        <p class="about-copy" style="font-family: main; left: 25%; position: relative; text-shadow: 3px 1px 2px #000; text-align: center;">The frosted flake event is a event that we host during December 1st - December 31st. We host fun events such at a Sphere where your goal is to destory every block to win rewards, Frosted moon to kill as many players as you can for a reward, and a frosted build challange to find out who has the best winter build!</p>
+    </div>
+    <div class="join-wrap">
+    <div class="join-col">
+        <p class="join-title">Join us on Java!</p>
+        <div class="join-step"><span class="join-num">1.</span><span class="join-text">Copy the IP play.riverstead.xyz</span></div>
+        <div class="join-step"><span class="join-num">2.</span><span class="join-text">Launch Minecraft and click Multiplayer</span></div>
+        <div class="join-step"><span class="join-num">3.</span><span class="join-text">Click add server and paste the IP</span></div>
+        <div class="join-step"><span class="join-num">4.</span><span class="join-text">Set the server name to RIVERSTEAD</span></div>
+        <div class="join-step"><span class="join-num">5.</span><span class="join-text">Click Join server and enjoy!</span></div>
+    </div>
+
+    <div class="join-col">
+        <p class="join-title">Join us on Bedrock!</p>
+        <div class="join-step"><span class="join-num">1.</span><span class="join-text">Copy the IP play.riverstead.xyz</span></div>
+        <div class="join-step"><span class="join-num">2.</span><span class="join-text">Launch Minecraft and click Play</span></div>
+        <div class="join-step"><span class="join-num">3.</span><span class="join-text">Click Servers and click add server</span></div>
+        <div class="join-step"><span class="join-num">4.</span><span class="join-text">Paste the IP and leave port as 19132</span></div>
+        <div class="join-step"><span class="join-num">5.</span><span class="join-text">Click add and play to join!</span></div>
+    </div>
+        </div>
+    <footer>
+        <div class="footer">
+            <p class="footer-river">RIVERSTEAD</p>
+            <p style="font-family: 'MC';">© Riverstead 2026</p>
+            <p style="font-family: 'MC';">Riverstead is not an official Minecraft product. We are not approved by or associated with Mojang or Microsoft.</p>
+        </div>
+    </footer>
+</body>
+</html>
+ 

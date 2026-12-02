@@ -1,51 +1,43 @@
 @font-face {
     font-family: "MC";
-    src: url("./extra/mcten.ttf");
-
+    src: url("./extra/minecraft.ttf");
 }
 @font-face {
     font-family: "main";
-    src: url("./extra/main.ttf");
-
+    src: url("./extra/poppins.ttf");
 }
-
-#logo {
+@font-face {
+    font-family: "mc_bold";
+    src: url("./extra/minecraft_bold.otf");
+}
+ 
+.logo {
     width: 15%;
     display: block;
     top: 15%;
-    left: 41%;
+    left: 43%;
     z-index: 10;
     position: absolute;
+    transition: transform 0.3s ease;
 }
-#header {
+.header {
     background-image: url("./images/banner.png");
     background-size: cover;
     background-position: center;
 }
-#nav {
-    position: absolute;
+.nav {
+    position: fixed;
     display: block;
-    bottom: 600px;
+    top: 0;
     height: 80px;
     width: 100%;
     box-sizing: border-box;
     z-index: 99;
-    background-color: rgba(80, 80, 80, 0.5);
+    background-color: rgba(0, 0, 0, 0.386);
+    font-size: 20px;
 }
-#navtext {
-    text-decoration: none;
-    color: white;
-    position: relative;
-    left: 5px;
-    z-index: 100;
-    font-family: 'MC';
-    bottom: 0px;
-    font-size: 45px;
-    text-align: center;
-    text-shadow: 3px 1px 2px #000;
-}
-
-#banner {
+ 
+.banner {
     width: 102%;
     left: -8px;
     display: inline-block;
@@ -53,75 +45,74 @@
     height: 50%;
     bottom: 25px;
 }
-.footer {
-    bottom: 1px;
-    width: 100%;
-    background-color: rgba(80, 80, 80, 0.5);
-    color: #fff;
-    text-align: center;
-    padding: 12px 0;
-}
-#main {
-    background-color: #1717A2;
+.main {
+    background-color: #0d0d0d;
     color: white;
-    text-shadow: 3px 1px 2px #000;
+    text-shadow: 3px 1px 2px .000;
 }
-#server {
+.server {
     position: absolute;
-    font-family: 'MC';
+    font-family: 'mc_bold';
     font-size: 2.0rem;
     bottom: 65%;
-    left: 19%;
-    z-index: 100;
-    background-color: #ffffff00;
-    text-decoration: none;
-    border: none;
-    color: white;
-    text-shadow: 3px 1px 2px #000;
-}
-#server2 {
-    position: absolute;
-    font-family: 'main';
-    font-size: 2.0rem;
-    bottom: 420px;
+    transition: transform 0.3s ease;
     left: 25%;
     z-index: 100;
-    text-shadow: 3px 1px 2px #000;
-}
-#dcserver {
-    position: absolute;
-    font-family: 'MC';
-    font-size: 2.0rem;
-    bottom: 475px;
-    left: 57%;
-    z-index: 100;
     background-color: #ffffff00;
     text-decoration: none;
+    cursor: pointer;
     border: none;
     color: white;
     text-shadow: 3px 1px 2px #000;
 }
-#dcserver2 {
+.server2 {
     position: absolute;
     font-family: 'main';
     font-size: 2.0rem;
-    bottom: 439px;
+    bottom: 61%;
+    left: 28%;
+    font-size: 1.8rem;
+    z-index: 100;
+    text-shadow: 3px 1px 2px #000;
+}
+.dcserver {
+    position: absolute;
+    transition: transform 0.3s ease;
+    font-family: 'mc_bold';
+    font-size: 2.0rem;
+    bottom: 69.5%;
+    left: 60%;
+    z-index: 100;
+    background-color: #ffffff00;
+    text-decoration: none;
+    cursor: pointer;
+    border: none;
+    color: white;
+    text-shadow: 3px 1px 2px #000;
+}
+.dcserver2 {
+    position: absolute;
+    font-family: 'main';
+    font-size: 2.0rem;
+    bottom: 65%;
+    left: 60.5%;
+    font-size: 1.8rem;
+    text-shadow: 3px 1px 2px #000;
+    z-index: 100;
+}
+.dcserver3 {
+    position: absolute;
+    font-family: 'main';
+    font-size: 2.0rem;
+    bottom: 61.5%;
+    text-shadow: 3px 1px 2px #000;
     left: 63%;
-    text-shadow: 3px 1px 2px #000;
+    font-size: 1.8rem;
     z-index: 100;
 }
-#dcserver3 {
-    position: absolute;
-    font-family: 'main';
-    font-size: 2.0rem;
-    bottom: 60%;
-    text-shadow: 3px 1px 2px #000;
-    left: 65%;
-    z-index: 100;
-}
-
-
-
+ 
+ 
+ 
 html, body {
     overflow-x: hidden;
 }
@@ -133,4 +124,186 @@ html, body {
 .hero-logo {
     max-width: 180px;
     height: auto;
+}
+ 
+.rivertext {
+    text-decoration: none;
+    background: linear-gradient(90deg, #7FCDFF, #1DA2D8);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    display: inline-block;
+    text-shadow: none;
+    filter: drop-shadow(.1em .1em 0 #0d0d0d);
+    position: relative;
+    left: 15px;
+    z-index: 100;
+    font-family: 'mc_bold';
+    bottom: -20px;
+    font-size: 35px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+.nav1 {
+    text-decoration: none;
+    color: white;
+    position: relative;
+    left: 900px;
+    z-index: 100;
+    font-family: 'MC';
+    bottom: -20px;
+    display: inline-block;
+    font-size: 25px;
+    text-align: center;
+    text-shadow: 3px 1px 2px #000;
+    transition: transform 0.3s ease;
+}
+.nav2 {
+    text-decoration: none;
+    color: white;
+    position: relative;
+    left: 910px;
+    z-index: 100;
+    font-family: 'MC';
+    bottom: -20px;
+    font-size: 25px;
+    transition: transform 0.3s ease;
+    text-align: center;
+    display: inline-block;
+    text-shadow: 3px 1px 2px #000;
+}
+.nav3 {
+    text-decoration: none;
+    color: white;
+    position: relative;
+    left: 920px;
+    z-index: 100;
+    font-family: 'MC';
+    display: inline-block;
+    bottom: -20px;
+    font-size: 25px;
+    transition: transform 0.3s ease;
+    text-align: center;
+    text-shadow: 3px 1px 2px #000;
+}
+.rivertext:hover {
+    transform: scale(1.05);
+    color:#1DA2D8;
+}
+.nav1:hover {
+    transform: scale(1.05);
+    color:#1DA2D8;
+}
+.nav2:hover {
+    transform: scale(1.05);
+    color:#1DA2D8;
+}
+.nav3:hover {
+    transform: scale(1.05);
+    color:#1DA2D8;
+}
+.logo:hover {
+    transform: scale(1.05);
+}
+.server:hover {
+    transform: scale(1.05);
+    color:#1DA2D8;
+}
+.dcserver:hover {
+    transform: scale(1.05);
+    color:#1DA2D8;
+}
+ 
+ 
+.footer {
+    bottom: 1px;
+    width: 100%;
+    background-color: rgba(80, 80, 80, 0.5);
+    color: #fff;
+    text-align: center;
+    padding: 12px 0;
+}
+.footer-river {
+    text-decoration: none;
+    background: linear-gradient(90deg, #7FCDFF, #1DA2D8);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    display: inline-block;
+    text-shadow: none;
+    filter: drop-shadow(.1em .1em 0 #0d0d0d);
+    position: relative;
+    font-family: 'mc_bold';
+    font-size: 35px;
+    text-align: center;
+}
+#link1 {
+    text-decoration: none;
+    color: white;
+    position: relative;
+    font-family: 'MC';
+    font-size: 25px;
+    text-align: center;
+    text-shadow: 3px 1px 2px #000;
+}
+#link2 {
+    text-decoration: none;
+    color: white;
+    position: relative;
+    font-family: 'MC';
+    font-size: 25px;
+    text-align: center;
+    text-shadow: 3px 1px 2px #000;
+}
+.join-wrap {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 120px;
+    margin-top: 40px;
+}
+.join-title {
+    font-family: 'MC';
+    font-size: 2rem;
+    text-shadow: 3px 1px 2px #000;
+    margin: 0 0 25px 0;
+}
+.join-step {
+    display: flex;
+    align-items: baseline;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+.join-num {
+    font-family: 'mc_bold';
+    font-size: 25px;
+    color: #1DA2D8;
+    text-shadow: 3px 1px 2px #000;
+}
+.join-text {
+    font-family: 'main';
+    font-size: 18px;
+    text-shadow: 3px 1px 2px #000;
+}
+#staff {
+    display: block;
+    width: 75px;
+    border-radius: 10%;
+}
+.staff-row {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 60px;
+}
+.staff-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.staff-name {
+    font-family: 'MC';
+    font-size: 28px;
+    text-shadow: 3px 1px 2px #000;
+    margin: 10px 0 0 0;
 }

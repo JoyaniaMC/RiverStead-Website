@@ -15,30 +15,30 @@
     <link rel="stylesheet" href="./style.css">
     <script src="https://cdn.jsdelivr.net/gh/leonardosnt/mc-player-counter/dist/mc-player-counter.min.js"></script>
 </head>
-<body class="main">
-    <div class="header">
-        <img src="./images/banners.png" class="banner" alt="Riverstead Banner">
-        <div class="nav">
-            <a href="index.html" class="rivertext">RIVERSTEAD</a>
-            <a href="staff.html" class="nav1">Staff</a>
-            <a href="events.html" class="nav2">Events</a>
-            <a href="https://dsc.gg/riverstead" class="nav3">Discord</a>
+<body id="main">
+    <div id="header">
+        <img src="./images/banners.png" id="banner" id="container-fluid" alt="Riverstead Banner">
+        <div id="nav">
+            <a href="index.html" id="rivertext">RIVERSTEAD</a>
+            <a href="staff.html" id="nav1">Staff</a>
+            <a href="events.html" id="nav2">Events</a>
+            <a href="https://dsc.gg/riverstead" id="nav3">Discord</a>
         </div>
         <div>
-            <div>
-                <p class="server"><button onclick="navigator.clipboard.writeText('play.riverstead.xyz')" class="server" title="Copy Server IP">RIVERSTEAD</button></p>
+            <div class="d-none d-md-block">
+                <p id="server"><button onclick="navigator.clipboard.writeText('play.riverstead.xyz')" id="server" title="Copy Server IP">RIVERSTEAD</button></p>
                 <div>
-                    <p class="server2"><span data-playercounter-ip="play.joyania.xyz">0</span> online</p>
+                    <p id="server2"><span data-playercounter-ip="play.joyania.xyz">0</span> online</p>
                 </div>
             </div>
             <div>
-                <a href="index.html"><img src="./images/logo.png" class="logo" alt="Riverstead Logo"></a>
+                <a href="index.html"><img src="./images/logo.png" id="logo" alt="Riverstead Logo"></a>
             </div>
             <div>
-                <a href="https://dsc.gg/riverstead" target="_blank" class="dcserver" title="Join our Discord Server">DISCORD</a>
+                <a href="https://dsc.gg/riverstead" target="_blank" id="dcserver" title="Join our Discord Server">DISCORD</a>
             </div>
             <div>
-                <span class="dcserver2">0</span><p class="dcserver3"> online</p>
+                <span id="dcserver2">0</span><p id="dcserver3"> online</p>
                 <script>
                     fetch("https://discord.com/api/guilds/1551009252909383772/widget.json")
                         .then(r => r.json())
@@ -63,28 +63,28 @@
         <p style="font-family: main; font-size: 1.2rem; left: 5%; text-align: center;">Riverstead was built around one simple idea: players come first. <br>While many Minecraft servers are driven solely by what the owners want or what management thinks is best, <br>we take a different approach. Every major feature, tweak, and rule on Riverstead is shaped by our community's voice and feedback. <br>As a dedicated Vanilla+ server, we stay true to our core identity by maintaining a welcoming, <br>non-toxic environment for everyone. While that means we occasionally have to turn down ideas that don't fit our<br> family-friendly values or vanilla gameplay style, our goal is always to say "yes" to as many player suggestions as possible.<br> You aren't just playing on Riverstead—you're actively helping us build it.</p>
         <br>
     </div>
-    <div class="join-wrap">
-    <div class="join-col">
-        <p class="join-title">Join us on Java!</p>
-        <div class="join-step"><span class="join-num">1.</span><span class="join-text">Copy the IP play.riverstead.xyz</span></div>
-        <div class="join-step"><span class="join-num">2.</span><span class="join-text">Launch Minecraft and click Multiplayer</span></div>
-        <div class="join-step"><span class="join-num">3.</span><span class="join-text">Click add server and paste the IP</span></div>
-        <div class="join-step"><span class="join-num">4.</span><span class="join-text">Set the server name to RIVERSTEAD</span></div>
-        <div class="join-step"><span class="join-num">5.</span><span class="join-text">Click Join server and enjoy!</span></div>
+    <div id="join-wrap">
+    <div id="join-col">
+        <p id="join-title">Join us on Java!</p>
+        <div id="join-step"><span id="join-num">1.</span><span id="join-text">Copy the IP play.riverstead.xyz</span></div>
+        <div id="join-step"><span id="join-num">2.</span><span id="join-text">Launch Minecraft and click Multiplayer</span></div>
+        <div id="join-step"><span id="join-num">3.</span><span id="join-text">Click add server and paste the IP</span></div>
+        <div id="join-step"><span id="join-num">4.</span><span id="join-text">Set the server name to RIVERSTEAD</span></div>
+        <div id="join-step"><span id="join-num">5.</span><span id="join-text">Click Join server and enjoy!</span></div>
     </div>
 
-    <div class="join-col">
-        <p class="join-title">Join us on Bedrock!</p>
-        <div class="join-step"><span class="join-num">1.</span><span class="join-text">Copy the IP play.riverstead.xyz</span></div>
-        <div class="join-step"><span class="join-num">2.</span><span class="join-text">Launch Minecraft and click Play</span></div>
-        <div class="join-step"><span class="join-num">3.</span><span class="join-text">Click Servers and click add server</span></div>
-        <div class="join-step"><span class="join-num">4.</span><span class="join-text">Paste the IP and leave port as 19132</span></div>
-        <div class="join-step"><span class="join-num">5.</span><span class="join-text">Click add and play to join!</span></div>
+    <div id="join-col">
+        <p id="join-title">Join us on Bedrock!</p>
+        <div id="join-step"><span id="join-num">1.</span><span id="join-text">Copy the IP play.riverstead.xyz</span></div>
+        <div id="join-step"><span id="join-num">2.</span><span id="join-text">Launch Minecraft and click Play</span></div>
+        <div id="join-step"><span id="join-num">3.</span><span id="join-text">Click Servers and click add server</span></div>
+        <div id="join-step"><span id="join-num">4.</span><span id="join-text">Paste the IP and leave port as 19132</span></div>
+        <div id="join-step"><span id="join-num">5.</span><span id="join-text">Click add and play to join!</span></div>
     </div>
         </div>
     <footer>
-        <div class="footer">
-            <p class="footer-river">RIVERSTEAD</p>
+        <div id="footer">
+            <p id="footer-river">RIVERSTEAD</p>
             <p style="font-family: 'MC';">© Riverstead 2026</p>
             <p style="font-family: 'MC';">Riverstead is not an official Minecraft product. We are not approved by or associated with Mojang or Microsoft.</p>
         </div>

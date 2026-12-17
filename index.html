@@ -18,7 +18,7 @@
 </head>
 <body id="main">
     <div id="header">
-        <img src="./images/banners.png" id="banner" id="container-fluid" alt="Riverstead Banner">
+        <img src="./images/banners.png" id="banner" id="img-fluid" alt="Riverstead Banner">
         <div id="nav">
             <a href="index.html" id="rivertext">RIVERSTEAD</a>
             <a href="staff.html" id="nav1">Staff</a>
@@ -35,10 +35,10 @@
             <div>
                 <a href="index.html"><img src="./images/logo.png" id="logo" alt="Riverstead Logo"></a>
             </div>
-            <div>
+            <div class="d-none d-md-block">
                 <a href="https://dsc.gg/riverstead" target="_blank" id="dcserver" title="Join our Discord Server">DISCORD</a>
             </div>
-            <div>
+            <div class="d-none d-md-block">
                 <span id="dcserver2">0</span><p id="dcserver3"> online</p>
                 <script>
                     fetch("https://discord.com/api/guilds/1551009252909383772/widget.json")
